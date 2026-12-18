@@ -1,6 +1,6 @@
 {
   "name": "roscni",
-  "version": "1.0.48-241",
+  "version": "1.0.48-242",
   "description": "ros cn ips rsc",
   "main": "index.js",
   "scripts": {
